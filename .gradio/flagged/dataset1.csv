@@ -1,0 +1,5 @@
+Pregnancies,Glucose Level,Blood Pressure,Skin Thickness,Insulin Level,BMI,Diabetes Pedigree Function,Age,Prediction Result,timestamp
+1,2,70,20,500,25,0.5,60,"🟩 No Diabetes Detected
+Probability: 0.26",2026-01-19 01:14:50.114524
+1,2,70,20,500,25,0.5,60,"🟩 No Diabetes Detected
+Probability: 0.26",2026-01-19 01:14:53.029649
